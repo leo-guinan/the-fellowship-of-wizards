@@ -1,0 +1,17 @@
+# OND-032 · prospective economics of reversibility
+
+Two blocks 32101 and 32102 of 32 independent paired networks of 64 potential contributors. Cross zero, dispersed and clustered withdrawals with sparse/dense dependency graphs, stable/successor control, intact/incomplete records, reversible/external disclosures and low/high contribution margins. Eight service rounds. Same latent participants, costs, reverse requests and graph across policies. Entry precedes realized demand. Conditional historical load is held fixed only in secondary controls. Report participation, gross contribution margin, implementation expense, exposure, loss of service, participant, institution and downstream positions separately. No real human or financial estimates.
+
+A0 irreversible, A1 full reconstruction per request, A2 continuous index, A3 periodic snapshots, A4 batched reconstruction, A5 gate plus selective rebuild, A6 advance policy selected from forecasts trained on separate networks, A7 deferred external execution, A8 retrospective best policy in the evaluated menu per network and environment. Include gate alone and selective rebuild alone. Oracle is a feasible-menu ceiling. Adaptive investment may know risk signals, graph design, margin and disclosure plan, never actual future withdrawals, succession, missing records or held-out scores. Save forecast decisions before evaluating held-out policies.
+
+For each test average paired cells within independent network before normal 95% intervals. Lower bounds must exceed zero in both blocks. Marginal inference only. H1–H7 use institution net, including priced liability, unless specified. No aggregate social score. All amounts per network over eight rounds.
+1. Option value. A5 beats A0 net under high margin with nonzero demand. Report destructive cases including zero demand.
+2. Financing. In that same stratum, additional entrants' gross operating margin alone covers full A5 implementation expenditure and service losses. Exclude avoided liabilities. Also report network-level coverage frequency and margin break-even.
+3. Complementarity. For nonzero demand with incomplete records A5 beats both gate alone and selective rebuild alone. Require both.
+4. Timing. Under clustered withdrawals and external disclosure A7 beats immediate execution under A5. Report zero-demand delay penalty.
+5. Density. On A4 clustered demand, raising dependencies per artifact increases the count of distinct artifacts rebuilt. Report overlap savings separately.
+6. Prediction. A6 beats every fixed main arm A0–A5 and A7 on mean held-out net across all cells. Include best validation-selected fixed comparator and batched comparison. No retrospective retuning.
+7. Distribution. At low margin and nonzero demand, A5 increases aggregate contributor welfare versus A0 while lowering institutional net. Require both signs.
+8. Irrecoverability. On external disclosures under nonzero demand compare immediate release, three-round deferral and refusal. For A5 entrants require a positive expected residual loss above positive release income in at least one predefined cell in both blocks, using the same cell. Decision rule uses a declared institution liability price only. Also report participant loss and release threshold. No use of future facts to make deployable choices.
+
+Secondary controls and accounting checks cannot upgrade a primary failure. Paper IV only. Gitwood design is a proposal, not operational changes.
